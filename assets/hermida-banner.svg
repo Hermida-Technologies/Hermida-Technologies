@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+<title id="title">Hermida Technologies</title>
+<desc id="desc">Engineering a more connected future. Software, infrastructure, automation.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080e1b"/><stop offset="1" stop-color="#142d43"/></linearGradient><linearGradient id="accent"><stop stop-color="#5fe5d3"/><stop offset="1" stop-color="#6da7ff"/></linearGradient></defs>
+<rect width="1280" height="400" rx="22" fill="url(#bg)"/>
+<g fill="none" stroke="#75b4d4" opacity=".16"><circle cx="1130" cy="190" r="230"/><circle cx="1130" cy="190" r="165"/><circle cx="1130" cy="190" r="100"/><path d="M870 0v400M1030 0v400M1190 0v400M800 110h480M800 270h480"/></g>
+<rect x="64" y="62" width="46" height="5" rx="2" fill="url(#accent)"/>
+<text x="64" y="113" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="4" fill="#79d6d4">SOFTWARE / INFRASTRUCTURE / AUTOMATION</text>
+<text x="60" y="190" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-2" fill="#f1f6fc">Hermida Technologies</text>
+<text x="64" y="244" font-family="Arial,Helvetica,sans-serif" font-size="27" fill="#b7c9da">Engineering a more connected future.</text>
+<path d="M64 290h1150" stroke="#355369"/>
+<text x="64" y="340" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#93adc1">BUILT AROUND YOUR BUSINESS.</text>
+<text x="1214" y="340" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#7ce5d6">hermida.app</text>
+</svg>
