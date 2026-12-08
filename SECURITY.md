@@ -2,7 +2,7 @@
 
 ## Report privately
 
-If you suspect a security vulnerability in this repository, open its [Security advisories page](https://github.com/RoboRocco/Hermida-Technologies/security/advisories) and choose **Report a vulnerability**. Private vulnerability reporting is enabled.
+If you suspect a security vulnerability in this repository, open its [Security advisories page]([https://github.com/RoboRocco/Hermida-Technologies/security/advisories](https://github.com/Hermida-Technologies/Hermida-Technologies/security/advisories)) and choose **Report a vulnerability**. Private vulnerability reporting is enabled.
 
 For a concern about a hosted Hermida service, start with the [website security page](https://hermida.app/security) or [Hermida Care](https://hermida.app/care). Ask for a private reporting channel before sending sensitive evidence.
 
