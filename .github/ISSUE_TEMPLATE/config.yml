@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Customer support — Hermida Care
+    url: https://hermida.app/care
+    about: Use private support for client, billing, and account requests.
+  - name: Report a security vulnerability privately
+    url: https://github.com/RoboRocco/Hermida-Technologies/security/advisories
+    about: Choose Report a vulnerability. Do not disclose security evidence in public issues.
+  - name: Service status
+    url: https://hermida.app/status
+    about: Check current service information before reporting availability problems.

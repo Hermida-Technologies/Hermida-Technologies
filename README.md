@@ -15,6 +15,24 @@
 
 Hermida Technologies designs and connects the systems that power modern businesses. We start with the work people need to do, then bring the application, identity, network, and support together around it. Founded by [Luke Hermida](https://lukehermida.com) in Melbourne, Florida.
 
+> [!TIP]
+> **New here?** Explore the [website](https://hermida.app), browse [developer resources](https://hermida.app/developers), or use the guide below to find the right next step.
+
+## Your Hermida starting point
+
+| I want to… | Go here |
+| :--- | :--- |
+| Explore the company and services | [hermida.app](https://hermida.app) |
+| Start a project | [Contact Hermida](https://hermida.app/contact) |
+| Get client or account help | [Hermida Care](https://hermida.app/care) |
+| Check availability | [System status](https://hermida.app/status) |
+| Learn about integrations | [Developers](https://hermida.app/developers) |
+| Report a vulnerability | [Private reporting instructions](SECURITY.md) |
+| Improve the documentation | [Contributing guide](CONTRIBUTING.md) |
+
+> [!WARNING]
+> **GitHub issues are public.** Keep passwords, API keys, client files, billing information, and private account details out of issues, pull requests, and screenshots. Use [Care](https://hermida.app/care) for customer requests and private reporting for vulnerabilities.
+
 ## Built around your business
 
 | Capability | What it makes possible |
@@ -62,6 +80,22 @@ A connected operating foundation across identity, support, billing, and administ
 ## Building responsibly
 
 We favor clear interfaces, maintainable systems, and AI that helps people make informed decisions. Environmental practices include efficient software, extending hardware life where practical, paperless workflows, and remote-first operations. Read our [environmental approach](https://hermida.app/environment).
+
+## Trust, safety, and collaboration
+
+| Resource | What you will find |
+| :--- | :--- |
+| [Security policy](SECURITY.md) | Private vulnerability reporting and exposed-secret steps |
+| [Safety tips](docs/SAFETY.md) | Safer sharing, downloads, and identity checks |
+| [Support guide](SUPPORT.md) | The right channel for each type of request |
+| [Contributing](CONTRIBUTING.md) | How to propose and validate improvements |
+| [Community guidelines](CODE_OF_CONDUCT.md) | Respectful and constructive participation |
+| [Repository organization](docs/ORGANIZATION.md) | Ownership, public/private boundaries, and responsibilities |
+
+**Website resources:** [Security](https://hermida.app/security) · [Privacy](https://hermida.app/privacy) · [Accessibility](https://hermida.app/accessibility) · [Environment](https://hermida.app/environment)
+
+> [!NOTE]
+> Repository protections cover this GitHub repository. They do not certify the hosted application, establish a service-level guarantee, or replace a security review.
 
 ## About this repository
 
